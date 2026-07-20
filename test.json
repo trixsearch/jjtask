@@ -1,0 +1,35 @@
+{
+  "letter_date": "April 08, 2026",
+  "uscis_office": "USCIS Chicago Lockbox\nAttn: I-129 H-1B (Box 88777)\n131 S. Dearborn St., 3rd Floor\nChicago, IL, US 60603-5517",
+
+  "petitioner_name": "PEST ORGANIZATION",
+
+  "beneficiary_name": "Ajitha P Packiaraj",
+  "gender": "her",
+
+  "company_profile": "PEST ORGANIZATION is a leading technology company specializing in software development and IT consulting services, headquartered in the United States. We provide end-to-end technology solutions to Fortune 500 clients across multiple industry verticals.",
+
+  "client_name": "Google LLC",
+  "work_location": "1600 Amphitheatre Pkwy, Mountain View, California, United States, 94043",
+
+  "vendor_names": "ABC Staffing Inc.",
+
+  "job_title": "Software Developer",
+  "pay_basis": "Yearly",
+  "salary": "100,000",
+
+  "occupation_name": "Software Developers, Applications",
+  "soc_code": "15-1132",
+
+  "min_degree": "Bachelors",
+  "degree_field": "Computer Science",
+
+  "degree_name": "Master of Science",
+  "university_name": "Silicon Valley University",
+  "university_country": "United States",
+
+  "pay_period": "Year",
+
+  "signatory_name": "Ajitha Robin",
+  "signatory_title": "PEST Manager"
+}
